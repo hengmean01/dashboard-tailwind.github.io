@@ -1,0 +1,18 @@
+.kantumruy {
+    font-family:  "Kantumruy Pro", sans-serif;
+    color:whitesmoke;
+}
+.bi {
+    color: white;
+}
+.opt{
+    font-family:  "Kantumruy Pro", sans-serif; 
+    color: gray;
+}
+option{
+    color: black;
+}
+.spacee{
+    display: flex;
+    
+}
